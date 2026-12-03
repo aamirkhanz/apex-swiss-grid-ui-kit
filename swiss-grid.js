@@ -1,6 +1,6 @@
 /*
- * Swiss Grid UI Kit for Oracle APEX Universal Theme 1.0.0: light and dark mode
- * TechRevX, MIT License - https://github.com/aamirkhanz/apex-swiss-grid-ui-kit
+ * Swiss Grid UI Kit for Oracle APEX Universal Theme 1.0.1: light and dark mode
+ * Aamir Sohail, MIT License - https://github.com/aamirkhanz/apex-swiss-grid-ui-kit
  *
  * The look is in swiss-grid.css; this file only switches between light and dark. Without it the kit stays light,
  * or follows a class you set yourself: <html class="sw-dark"> for dark.
